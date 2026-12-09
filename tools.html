@@ -234,6 +234,27 @@
   @media (max-width: 420px) { .tool-stats { gap: 0.9rem 1.15rem; } }
 
 
+  /* ── 도구 관계도 ────────────────────────────────
+     어느 앱이 다른 앱으로 넘겨주고, 어느 앱이 앞의 앱에서 나왔는지. */
+  .syn-scroll { overflow-x: auto; margin-top: 1.8rem; padding-bottom: 0.5rem; }
+  .syn-fig { min-width: 640px; }
+  .syn-fig svg { display: block; width: 100%; height: auto; }
+  .syn-fig a { border-bottom: none; }
+  .syn-fig a:hover .syn-card { fill: var(--paper-warm); }
+  .syn-fig a:focus-visible .syn-card { fill: var(--paper-warm); }
+  .syn-legend {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem 1.7rem;
+    margin: 1.3rem 0 0;
+    padding: 0;
+    font-size: 0.84rem;
+    color: var(--ink-faint);
+  }
+  .syn-legend li { display: flex; align-items: center; gap: 0.55rem; }
+  .syn-key { flex: none; width: 30px; height: 0; border-top: 2.4px solid var(--ink); }
+  .syn-key--soft { border-top: 2.4px dashed var(--ink-faint); }
 </style>
 </head>
 <body>
@@ -274,6 +295,126 @@
       막히는 순간에서 골라 보고 싶다면 → <a href="https://m1zz.github.io/app-portfolio/shop.html" target="_blank" rel="noopener">리이오 생활도구점 ↗</a>
     </p>
   </section>
+
+  <section class="container" id="synergy">
+    <div class="section-tag">Map</div>
+    <h2 class="section-title">어떻게 이어지는가</h2>
+    <p class="section-desc">
+      따로 만든 앱들이지만 몇은 서로 손을 잡고 있습니다. 굵은 선은 한 앱에서 만든 것을 다른 앱으로 바로 넘기는 자리,
+      점선은 앞의 앱이 남긴 문제나 만든 부품에서 다음 앱이 나온 자리입니다. 상자를 누르면 그 앱 카드로 갑니다.
+    </p>
+
+    <div class="syn-scroll">
+      <div class="syn-fig">
+        <svg viewBox="0 0 960 440" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="도구 관계도. 칸을 가로로 놓고, 서로 이어진 앱 열 개를 그렸습니다. 밑줄에서 그은 문장은 이어생각에서 이어 생각하고, 펀칭에서 뜯은 스티커는 한땀에서 도안이 되고, 세끼에서 찍은 끼니 사진은 여울의 연표에 남습니다. 클립키보드로 번 시간이 조각으로 남은 문제에서 욕망의 무지개가 나왔고, 일본길찾기는 한국길찾기의 판정 엔진을 물려받았습니다.">
+          <defs>
+            <marker id="synArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M0 0 L10 5 L0 10 z" fill="#0A0A0A"/>
+            </marker>
+            <marker id="synArrowSoft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M0 0 L10 5 L0 10 z" fill="#6E6E6E"/>
+            </marker>
+          </defs>
+          <g font-family="'Noto Sans KR', sans-serif" font-size="13.5" fill="#6E6E6E" text-anchor="middle">
+            <text x="80" y="58">01 덜어내기</text>
+            <text x="215" y="58" fill="#BDBDBD">02 계획</text>
+            <text x="350" y="58">03 보이게</text>
+            <text x="485" y="58">04 시간</text>
+            <text x="620" y="58" fill="#BDBDBD">05 시작</text>
+            <text x="755" y="58">06 상태</text>
+            <text x="890" y="58">07 딴짓</text>
+          </g>
+          <line x1="18" y1="76" x2="952" y2="76" stroke="#EAEAEA" stroke-width="1"/>
+
+          <!-- 굵은 선: 앱 안에서 다른 앱으로 넘겨준다 -->
+          <line x1="80" y1="282.0" x2="80" y2="354.0" stroke="#0A0A0A" stroke-width="2.6" marker-end="url(#synArrow)"/>
+          <rect x="32.0" y="309.0" width="96" height="19" fill="#FFFFFF"/>
+          <text x="80" y="323.0" font-family="'Noto Sans KR', sans-serif" font-size="12.5" fill="#6E6E6E" text-anchor="middle">문장을 이어서</text>
+          <line x1="890" y1="142.0" x2="890" y2="214.0" stroke="#0A0A0A" stroke-width="2.6" marker-end="url(#synArrow)"/>
+          <rect x="828.0" y="169.0" width="124" height="19" fill="#FFFFFF"/>
+          <text x="890" y="183.0" font-family="'Noto Sans KR', sans-serif" font-size="12.5" fill="#6E6E6E" text-anchor="middle">스티커를 도안으로</text>
+          <line x1="693.0" y1="390" x2="416.0" y2="390" stroke="#0A0A0A" stroke-width="2.6" marker-end="url(#synArrow)"/>
+          <rect x="459.5" y="363" width="190" height="19" fill="#FFFFFF"/>
+          <text x="554.5" y="377" font-family="'Noto Sans KR', sans-serif" font-size="12.5" fill="#6E6E6E" text-anchor="middle">끼니 사진이 연표에 남습니다</text>
+
+          <!-- 점선: 앞의 앱에서 나왔다 -->
+          <line x1="142.0" y1="110" x2="284.0" y2="110" stroke="#6E6E6E" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#synArrowSoft)"/>
+          <rect x="160.0" y="83" width="106" height="19" fill="#FFFFFF"/>
+          <text x="213.0" y="97" font-family="'Noto Sans KR', sans-serif" font-size="12.5" fill="#6E6E6E" text-anchor="middle">번 시간이 조각으로</text>
+          <line x1="485" y1="142.0" x2="485" y2="214.0" stroke="#6E6E6E" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#synArrowSoft)"/>
+          <rect x="435.0" y="169.0" width="100" height="19" fill="#FFFFFF"/>
+          <text x="485" y="183.0" font-family="'Noto Sans KR', sans-serif" font-size="12.5" fill="#6E6E6E" text-anchor="middle">같은 판정 엔진</text>
+
+          <!-- 카드 -->
+          <a href="#app-clipkeyboard">
+            <rect class="syn-card" x="18.0" y="78.0" width="124" height="64" rx="3" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1.8"/>
+            <text x="80" y="107" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="700" fill="#0A0A0A" text-anchor="middle">클립키보드</text>
+            <text x="80" y="128" font-family="'Noto Sans KR', sans-serif" font-size="12" fill="#6E6E6E" text-anchor="middle">iPhone · Mac 한 창고</text>
+          </a>
+          <a href="#app-bookmark-shot">
+            <rect class="syn-card" x="18.0" y="218.0" width="124" height="64" rx="3" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1.8"/>
+            <text x="80" y="247" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="700" fill="#0A0A0A" text-anchor="middle">밑줄</text>
+            <text x="80" y="268" font-family="'Noto Sans KR', sans-serif" font-size="12" fill="#6E6E6E" text-anchor="middle">문장에 긋는다</text>
+          </a>
+          <a href="#app-think-flow">
+            <rect class="syn-card" x="18.0" y="358.0" width="124" height="64" rx="3" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1.8"/>
+            <text x="80" y="387" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="700" fill="#0A0A0A" text-anchor="middle">이어생각</text>
+            <text x="80" y="408" font-family="'Noto Sans KR', sans-serif" font-size="12" fill="#6E6E6E" text-anchor="middle">생각을 잇는다</text>
+          </a>
+          <a href="#app-schedule-density">
+            <rect class="syn-card" x="288.0" y="78.0" width="124" height="64" rx="3" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1.8"/>
+            <text x="350" y="107" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="700" fill="#0A0A0A" text-anchor="middle">욕망의 무지개</text>
+            <text x="350" y="128" font-family="'Noto Sans KR', sans-serif" font-size="12" fill="#6E6E6E" text-anchor="middle">조각 시간을 본다</text>
+          </a>
+          <a href="#app-yeoul">
+            <rect class="syn-card" x="288.0" y="358.0" width="124" height="64" rx="3" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1.8"/>
+            <text x="350" y="387" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="700" fill="#0A0A0A" text-anchor="middle">여울</text>
+            <text x="350" y="408" font-family="'Noto Sans KR', sans-serif" font-size="12" fill="#6E6E6E" text-anchor="middle">사진으로 된 연표</text>
+          </a>
+          <a href="#app-korea-navi">
+            <rect class="syn-card" x="423.0" y="78.0" width="124" height="64" rx="3" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1.8"/>
+            <text x="485" y="107" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="700" fill="#0A0A0A" text-anchor="middle">한국길찾기</text>
+            <text x="485" y="128" font-family="'Noto Sans KR', sans-serif" font-size="12" fill="#6E6E6E" text-anchor="middle">승강장을 확인한다</text>
+          </a>
+          <a href="#app-japan-transit">
+            <rect class="syn-card" x="423.0" y="218.0" width="124" height="64" rx="3" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1.8"/>
+            <text x="485" y="247" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="700" fill="#0A0A0A" text-anchor="middle">일본길찾기</text>
+            <text x="485" y="268" font-family="'Noto Sans KR', sans-serif" font-size="12" fill="#6E6E6E" text-anchor="middle">같은 확인, 일본</text>
+          </a>
+          <a href="#app-three-meals">
+            <rect class="syn-card" x="693.0" y="358.0" width="124" height="64" rx="3" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1.8"/>
+            <text x="755" y="387" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="700" fill="#0A0A0A" text-anchor="middle">세끼</text>
+            <text x="755" y="408" font-family="'Noto Sans KR', sans-serif" font-size="12" fill="#6E6E6E" text-anchor="middle">끼니를 찍는다</text>
+          </a>
+          <a href="#app-punching">
+            <rect class="syn-card" x="828.0" y="78.0" width="124" height="64" rx="3" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1.8"/>
+            <text x="890" y="107" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="700" fill="#0A0A0A" text-anchor="middle">펀칭</text>
+            <text x="890" y="128" font-family="'Noto Sans KR', sans-serif" font-size="12" fill="#6E6E6E" text-anchor="middle">스티커를 뜯는다</text>
+          </a>
+          <a href="#app-pixel-mimi">
+            <rect class="syn-card" x="828.0" y="218.0" width="124" height="64" rx="3" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1.8"/>
+            <text x="890" y="247" font-family="'Noto Sans KR', sans-serif" font-size="16" font-weight="700" fill="#0A0A0A" text-anchor="middle">한땀</text>
+            <text x="890" y="268" font-family="'Noto Sans KR', sans-serif" font-size="12" fill="#6E6E6E" text-anchor="middle">도안을 만든다</text>
+          </a>
+        </svg>
+      </div>
+    </div>
+
+    <ul class="syn-legend">
+      <li><span class="syn-key"></span>앱 안에서 다른 앱으로 넘겨줍니다</li>
+      <li><span class="syn-key syn-key--soft"></span>앞의 앱에서 나왔습니다</li>
+    </ul>
+
+    <p class="small muted" style="margin-top:1.1rem;">
+      클립키보드가 5년 먼저 있었습니다. 반복을 덜어내 시간을 벌었더니 그 시간이 조각으로만 남아서, 조각의 모양을 보려고 욕망의 무지개를 만들었습니다.
+      나머지는 한 앱에서 끝난 일이 다음 앱의 시작이 되는 자리를 하나씩 이어 붙인 것입니다.
+      마흔여덟 개 중 아직 열 개만 이어져 있고, 흐린 칸은 아직 어디와도 잇지 않았습니다.
+    </p>
+  </section>
+
+  <div class="scribble-divider container">
+    <svg viewBox="0 0 80 14"><path d="M2 7 Q 12 1, 22 7 T 42 7 T 62 7 T 78 7" /></svg>
+  </div>
 
   <section class="container">
 
