@@ -50,6 +50,7 @@ iOS 개발자 Leeo의 작은 연습장입니다. 가르치는 일에 대해 오�
 ├─ thoughts.html           블로그 + 컨퍼런스
 ├─ academy.html            커리큘럼 + 무료 강의
 ├─ tools.html              만든 도구들
+├─ apps/                   앱마다 문제 · 의도 · 풀이 (scripts/build-tools.py 가 data/apps.json 으로 만든다)
 ├─ coaching.html           코칭 (완주 코칭 · 멘토 코칭 고르기)
 ├─ coaching-finish.html    완주 코칭, 1인 개발자 8주
 ├─ coaching-mentor.html    멘토 코칭, 멘토 1:1 · 운영사 워크숍

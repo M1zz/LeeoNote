@@ -1,5 +1,5 @@
 {
-  "_howto": "도구 페이지가 읽는 곳입니다. 앱을 늘리려면 apps 에 한 덩어리를 추가하고 python3 scripts/build-tools.py 를 돌리세요. phase 는 tools.html 의 칸(reduce · plan · see · catch · start · check · play)이고, tagline · problem · intent · solution 이 카드의 한 줄 · 문제 · 의도 · 풀이입니다. read 는 왜 만들었는지 쓴 글, order 는 카드 밑의 작은 안내입니다.",
+  "_howto": "도구 페이지가 읽는 곳입니다. 앱을 늘리려면 apps 에 한 덩어리를 추가하고 python3 scripts/build-tools.py 를 돌리세요. phase 는 tools.html 의 칸(reduce · plan · see · catch · start · check · play)이고, tagline · problem · intent · solution 이 타일 아래 한 줄과 상세 페이지(apps/<id>.html)의 문제 · 의도 · 풀이입니다. read 는 왜 만들었는지 쓴 글, order 는 카드 밑의 작은 안내입니다.",
   "_update": "스토어에서 오는 값(rating·reviews·countries·since·version)은 `python3 scripts/update-app-stats.py` 로 갱신됩니다. 손으로 고치지 마세요.",
   "_downloads": "downloads 만 사람이 적습니다. App Store Connect ▸ 판매 및 동향의 누적 '최초 다운로드' 수치이고, 공개 API 에는 없습니다. 아직 없으면 null 로 두면 배지가 그려지지 않습니다.",
   "_badges": "badges 배열의 순서대로 숫자판 칸을 그립니다. downloads · rating · reviews · countries · since 중에서 고르세요. 값이 없는 칸은 조용히 빠지고, 별점과 평가 수는 평가가 5개는 모여야 나옵니다 (한 명이 준 ★5 는 평점이 아니라 우연이라서). reviews 는 별점 수(userRatingCount)이지 글로 쓴 리뷰 수가 아니고, countries 는 평가가 하나라도 온 나라 수이지 판매 국가 수가 아닙니다. 판매는 그보다 훨씬 넓습니다. 알약 모양은 쓰지 않습니다. 이 사이트에서 알약은 누를 수 있는 것(생각 페이지의 태그 칩)의 모양이라 사실을 알약으로 그리면 필터로 읽힙니다.",
@@ -1383,43 +1383,132 @@
       "id": "reduce",
       "name": "머리에서 덜어내기",
       "desc": "외워두던 걸 머리 밖에 내려놓기",
-      "intro": "머리가 붙들고 있던 걸 도구에 맡깁니다. 외우고 붙잡아 두느라 정작 생각할 자리가 없다면 이 칸을 보세요."
+      "intro": "머리가 붙들고 있던 걸 도구에 맡깁니다. 외우고 붙잡아 두느라 정작 생각할 자리가 없다면 이 칸을 보세요.",
+      "short": "덜어내기"
     },
     {
       "id": "plan",
       "name": "복잡한 계획 세우기",
       "desc": "머리로 안 잡히는 걸 화면 위로",
-      "intro": "일정·돈·범위처럼 머릿속에서 굴리면 자꾸 흘러내리는 것들을, 눈에 보이는 구조로 내려놓습니다."
+      "intro": "일정·돈·범위처럼 머릿속에서 굴리면 자꾸 흘러내리는 것들을, 눈에 보이는 구조로 내려놓습니다.",
+      "short": "계획"
     },
     {
       "id": "see",
       "name": "안 보이는 걸 보기",
       "desc": "흘러가서 안 잡히던 것을 눈앞에",
-      "intro": "시간, 색, 걸은 길, 소리처럼 흘러가 버려서 실감이 안 나던 것을 화면 위에 남겨 봅니다. 「손에 잡히게」라는 값이 가장 잘 드러나는 칸입니다."
+      "intro": "시간, 색, 걸은 길, 소리처럼 흘러가 버려서 실감이 안 나던 것을 화면 위에 남겨 봅니다. 「손에 잡히게」라는 값이 가장 잘 드러나는 칸입니다.",
+      "short": "보이게"
     },
     {
       "id": "catch",
       "name": "실제 시간 아끼기",
       "desc": "끊기고 헛걸음하는 시간 줄이기",
-      "intro": "발표 끝 무렵, 연습하다 손을 떼는 순간, 낯선 승강장처럼 몇 초가 흐름을 끊는 자리입니다. 그 몇 초를 줄이는 도구를 모았습니다."
+      "intro": "발표 끝 무렵, 연습하다 손을 떼는 순간, 낯선 승강장처럼 몇 초가 흐름을 끊는 자리입니다. 그 몇 초를 줄이는 도구를 모았습니다.",
+      "short": "시간"
     },
     {
       "id": "start",
       "name": "처음 시작하기",
       "desc": "첫걸음이 안 떼질 때",
-      "intro": "아무것도 모르는 상태에서 손이 움직일 때까지. 답을 주는 대신 다음 한 걸음만큼의 발판을 놓습니다."
+      "intro": "아무것도 모르는 상태에서 손이 움직일 때까지. 답을 주는 대신 다음 한 걸음만큼의 발판을 놓습니다.",
+      "short": "시작"
     },
     {
       "id": "check",
       "name": "내 상태 확인하기",
       "desc": "지금 어디쯤인지 스스로 판정",
-      "intro": "틀렸다고 말해 줄 사람이 없을 때, 감 대신 기록으로 확인합니다. 혼자 버티는 사람에게 가장 비어 있는 자리입니다."
+      "intro": "틀렸다고 말해 줄 사람이 없을 때, 감 대신 기록으로 확인합니다. 혼자 버티는 사람에게 가장 비어 있는 자리입니다.",
+      "short": "상태"
     },
     {
       "id": "play",
       "name": "딴짓할 자리",
       "desc": "쓸모보다 재미로 만든 것들",
-      "intro": "효율이 목적이 아닌 칸입니다. 이런 게 하나쯤 있어야 오래 만들게 되더군요."
+      "intro": "효율이 목적이 아닌 칸입니다. 이런 게 하나쯤 있어야 오래 만들게 되더군요.",
+      "short": "딴짓"
     }
-  ]
+  ],
+  "map": {
+    "_howto": "관계도. nodes 는 앱 id 와 [칸 번호, 줄], edges 의 kind 는 pass(앱 안에서 넘겨줌 · 굵은 선) 또는 from(앞의 앱에서 나옴 · 점선). 칸은 phases 순서(1부터)다.",
+    "nodes": {
+      "clipkeyboard": [
+        1,
+        1
+      ],
+      "bookmark-shot": [
+        1,
+        2
+      ],
+      "think-flow": [
+        1,
+        3
+      ],
+      "schedule-density": [
+        3,
+        1
+      ],
+      "yeoul": [
+        3,
+        3
+      ],
+      "korea-navi": [
+        4,
+        1
+      ],
+      "japan-transit": [
+        4,
+        2
+      ],
+      "three-meals": [
+        6,
+        3
+      ],
+      "punching": [
+        7,
+        1
+      ],
+      "pixel-mimi": [
+        7,
+        2
+      ]
+    },
+    "edges": [
+      {
+        "from": "bookmark-shot",
+        "to": "think-flow",
+        "kind": "pass",
+        "label": "문장을 이어서",
+        "why": "밑줄 친 문장을 이어생각에서 이어 생각합니다"
+      },
+      {
+        "from": "punching",
+        "to": "pixel-mimi",
+        "kind": "pass",
+        "label": "스티커를 도안으로",
+        "why": "뜯어 낸 스티커를 한땀에서 도안으로 만듭니다"
+      },
+      {
+        "from": "three-meals",
+        "to": "yeoul",
+        "kind": "pass",
+        "label": "끼니 사진이 연표에 남습니다",
+        "why": "찍은 끼니 사진이 여울의 연표에 남습니다"
+      },
+      {
+        "from": "clipkeyboard",
+        "to": "schedule-density",
+        "kind": "from",
+        "label": "번 시간이 조각으로",
+        "why": "클립키보드로 번 시간이 조각으로만 남아서 만들었습니다"
+      },
+      {
+        "from": "korea-navi",
+        "to": "japan-transit",
+        "kind": "from",
+        "label": "같은 판정 엔진",
+        "why": "한국길찾기의 판정 엔진을 그대로 씁니다"
+      }
+    ]
+  }
 }

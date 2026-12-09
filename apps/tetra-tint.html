@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TetraTint · 리이오의 연습장</title>
+<meta name="description" content="커스텀 색과 폰트를 접근성에 맞추는 도구. 시스템 컬러는 다크 모드와 고대비에 맞춰 알아서 바뀌지만, 직접 정한 브랜드 컬러와 커스텀 폰트는 그대로 남습니다. 모드마다 색을 손으로 맞추고 대비를 눈대중으로 보다 보면 놓치는 곳이 생깁니다.">
+<meta property="og:title" content="TetraTint · 리이오의 연습장">
+<meta property="og:description" content="커스텀 색과 폰트를 접근성에 맞추는 도구. 시스템 컬러는 다크 모드와 고대비에 맞춰 알아서 바뀌지만, 직접 정한 브랜드 컬러와 커스텀 폰트는 그대로 남습니다. 모드마다 색을 손으로 맞추고 대비를 눈대중으로 보다 보면 놓치는 곳이 생깁니다.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://m1zz.github.io/LeeoNote/apps/tetra-tint.html">
+<meta property="og:image" content="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/6a/38/f36a38d0-57fa-ebd6-d233-47fa361cffbe/AppIcon-0-0-85-220-0-5-0-2x-P3.png/512x512bb.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://m1zz.github.io/LeeoNote/apps/tetra-tint.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/notebook.css">
+<link rel="stylesheet" href="../css/app.css">
+<link rel="preconnect" href="https://www.googletagmanager.com">
+<script async src="../js/analytics.js"></script>
+</head>
+<body>
+<!-- scripts/build-tools.py 가 data/apps.json 으로 만든 페이지입니다. 손으로 고치지 마세요. -->
+<header class="topbar container">
+  <div class="topbar-inner">
+    <a href="../index.html" class="brand">
+      리이오의 연습장 <span class="brand-mark">리이오가 배우고 기록으로 발전시키는 곳</span>
+    </a>
+    <nav class="topnav">
+      <a href="../about.html">ABOUT</a>
+      <a href="../thoughts.html">생각</a>
+      <a href="../frameworks.html">성장 프레임워크</a>
+      <a href="../tools.html" class="active">도구</a>
+      <a href="../coaching.html">코칭</a>
+      <a href="../join.html">직접 만들기</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="container page-head app-detail">
+    <a class="app-back" href="../tools.html#see">← 도구 · 03 안 보이는 걸 보기</a>
+    <div class="app-hero">
+      <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/6a/38/f36a38d0-57fa-ebd6-d233-47fa361cffbe/AppIcon-0-0-85-220-0-5-0-2x-P3.png/256x256bb.png" alt="TetraTint 아이콘" width="96" height="96">
+      <div>
+        <h1 class="page-title">TetraTint</h1>
+        <p class="page-sub">커스텀 색과 폰트를 접근성에 맞추는 도구</p>
+      </div>
+    </div>
+    <div class="tool-stats" data-app="tetra-tint" hidden></div>
+
+    <dl class="tool-story">
+        <div class="tool-row"><dt>문제</dt><dd>시스템 컬러는 다크 모드와 고대비에 맞춰 알아서 바뀌지만, 직접 정한 브랜드 컬러와 커스텀 폰트는 그대로 남습니다. 모드마다 색을 손으로 맞추고 대비를 눈대중으로 보다 보면 놓치는 곳이 생깁니다.</dd></div>
+        <div class="tool-row"><dt>의도</dt><dd>저는 시스템이 자동으로 해 주는 일과 해 주지 않는 일 사이의 빈자리를 봤습니다. 그래서 새 규칙을 만들기보다 시스템 컬러가 모드마다 달라지는 실제 패턴을 따라, 내 색도 시스템 값처럼 움직이게 하는 Mac 도구로 만들었습니다.</dd></div>
+        <div class="tool-row"><dt>풀이</dt><dd>라이트 모드 색 하나를 넣으면 라이트, 다크와 각각의 고대비까지 네 가지 변형을 만들어 colorset, SwiftUI, UIKit 코드로 내보냅니다. hex 목록 대비 일괄 검사, 색각이상 시뮬레이션, 커스텀 폰트가 글자 크기를 따르게 하는 코드도 만들어 줍니다.</dd></div>
+    </dl>
+
+    <div class="tool-actions">
+      <a class="tool-btn tool-btn--go" href="https://apps.apple.com/kr/app/id6789206198" target="_blank" rel="noopener">App Store 에서 받기 ↗</a>
+    </div>
+    <div class="tool-meta">macOS · 무료 · 앱 내 구입</div>
+
+      <div class="app-section-k">같은 칸 · 03 안 보이는 걸 보기</div>
+      <div class="app-near">
+        <a href="schedule-density.html"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/fe/40/06fe40bb-f4ae-0885-3193-2ce2b5b1b528/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg" alt="" loading="lazy">욕망의 무지개</a>
+        <a href="burning-my-life.html"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5f/ea/df/5feadfed-c212-1382-28d5-ea2806052db8/AppIcon-0-0-1x_U007epad-0-1-85-220.jpeg/100x100bb.jpg" alt="" loading="lazy">불타는 내인생</a>
+        <a href="sky-dex.html"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/e5/68/ade56801-cb15-1047-87b0-ddadc30b7864/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg" alt="" loading="lazy">하늘색</a>
+        <a href="footprint-diary.html"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/c7/23/b1c72302-ce43-d1ca-cf8d-1468ce02abe0/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.jpg" alt="" loading="lazy">벅터벅터</a>
+        <a href="yeoul.html"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/90/a2/53/90a25361-2f74-e579-2260-b87e001709c4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg" alt="" loading="lazy">여울</a>
+        <a href="sight-singer.html"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/22/ed/4222edc3-707f-16ed-8eea-ce6b5f06cf2f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg" alt="" loading="lazy">초견</a>
+      </div>
+  </section>
+</main>
+
+<script src="../js/app-stats.js"></script>
+
+<footer class="container">
+  <div class="footer-quote">작은 도구 하나가, 누군가의 막힘을 푼다.</div>
+
+  <nav class="footer-nav" aria-label="사이트 안내">
+    <a href="../index.html">홈</a>
+    <a href="../about.html">ABOUT</a>
+    <a href="../thoughts.html">생각</a>
+    <a href="../frameworks.html">성장 프레임워크</a>
+    <a href="../tools.html">도구</a>
+    <a href="../coaching.html">코칭</a>
+    <a href="../join.html">직접 만들기</a>
+    <a href="../academy.html">아카데미</a>
+    <a href="../buildlog.html">빌드로그</a>
+  </nav>
+
+  <div class="footer-contact">
+    <div class="footer-invite">같이 재미있는 것 만들어 보실래요?</div>
+    <a class="footer-mail" href="mailto:leeo@kakao.com">leeo@kakao.com</a>
+    <div class="footer-invite-sub">협업도, 제안도, 그냥 인사도 좋습니다. 편하게 보내주세요.</div>
+    <div class="footer-links">
+      <a href="https://open.kakao.com/o/pkdN2Oli" target="_blank" rel="noopener">카카오톡 오픈채팅</a>
+      <a href="https://www.youtube.com/@Leeo25" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://leeo25.substack.com" target="_blank" rel="noopener">블로그</a>
+      <a href="https://www.inflearn.com/users/604991/@leeo" target="_blank" rel="noopener">인프런</a>
+      <a href="https://github.com/M1zz" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+
+  <div class="footer-copy">© 2026 Leeo</div>
+</footer>
+
+</body>
+</html>
